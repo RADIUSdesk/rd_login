@@ -24,7 +24,7 @@ var sConnectLite = (function () {
         var refreshInterval = 20; //ditto
         
         var useCHAP         = false;
-        var redirectTo      = 'https://payment-notice.honest.net/?type=portal'
+        var redirectTo      = 'https://www.radiusdesk.com/?type=portal'
         
         
         var cDebug  = false;
